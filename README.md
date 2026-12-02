@@ -13,7 +13,8 @@
 Github工作空间/
 ├── README.md          # 项目说明
 ├── index.py           # 示例 Python 程序
-└── .gitignore         # Git 忽略规则
+├── .gitignore         # Git 忽略规则
+└── CHANGELOG.md       # 更新日志（远程添加）
 ```
 
 ## 快速命令
@@ -27,6 +28,10 @@ git push
 # 拉取远程最新代码到本地
 git pull
 ```
+
+## 更新日志
+
+- 2026-12-03: 远程添加更新日志，演示 pull 拉取流程
 
 ## 作者
 
